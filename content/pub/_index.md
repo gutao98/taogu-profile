@@ -21,6 +21,7 @@ header:
 <font size=2>
 
 
+1.  Xianhong Wen, Tianyu Chen, Zike Qiao, Hualin zhou, Fan Wu, Jieyang Zhou, Bin Hu, Sheng Ren, Kehua Guo, and Tao Gu. Beyond View-wise Restoration: Geometry-Consistent 3D Blind Super-Resolution with Gaussian Splatting, in Proc. of the Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027), Montréal, Canada, 16–23 February 2027.
 1.  Rui Ding, Jing Hu, Mei Chen, Xi Wu, Hualin Zhou, Fan Wu, Kehua Guo, and Tao Gu. Temporal Prototype Alignment for Frozen-Feature Dataset Distillation, in Proc. of the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Sydney, 6–12 Dec 2026.
 1.  Yu Zhang, Xi Zhang, Hualin Zhou, Xinyuan Chen, Shang Gao, Hong Jia, Jianfei Yang, Yuankai Qi, and Tao Gu. XTransfer: Modality-Agnostic Few-Shot Model Transfer for Human Sensing at the Edge, in Proc. of the 43rd International Conference on Machine Learning (ICML 2026), Seoul, South Korea, 6–11 July 2026.
 1.  Yufei Chen, Yao Wang, Haibin Zhang, Hualin Zhou, and Tao Gu. From Extraction to Deduction: Resolving Functional Misalignment in RAG via a Collaborative Critic-Reasoner Framework, in Proc. of the 43rd International Conference on Machine Learning (ICML 2026), Seoul, South Korea, 6–11 July 2026.
@@ -150,6 +151,11 @@ header:
 <font size=2>
 
 
+1.  Junying Ma, Fo Shan, Qu Wang, Meixia Fu, Ming Xia, Jianquan Wang, Changyuan Yu, and Tao Gu. SAP-LIO: Scene-Adaptive Parameter Tuning for LiDAR–Inertial Odometry, IEEE Sensors Journal, Vol. 26, No. 23, 01 December 2026.
+
+1.  Jinsong Chen, Jinping Niu, Maiqian Lv, Tao Gu, Jiancun Fan, and Yanyan Li. Joint MEC and ISAC Design in HetNets with SIM-Aided Wireless Backhaul, IEEE Sensors Journal, Vol. 26, No. 21, 01 November 2026.
+
+1.  Qi Wang, Huiying Jin, Hai Dong, Pengcheng Zhang, A. K. Qin, and Tao Gu. Meta-Reinforcement Learning for Computation Offloading and Resource Allocation in MEC-Enabled Immersive Metaverse, IEEE Transactions on Mobile Computing (TMC), Vol. 25, No. 9, September 2026.
 
 1. Tao Ju, Zhiqing Wang, Heting Kang, Jiuyuan Huo, and Tao Gu. TayMAML: A meta reinforcement learning-based task scheduling method for edge computing, Expert Systems with Applications, Vol. 310, pp. 131253, 10 May 2026.
 
